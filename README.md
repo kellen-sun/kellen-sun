@@ -8,7 +8,6 @@ I like to read books, draw, play the guitar and workout in my free time.
 
 ## I'm currently working on:
 
-* Adding more stuff to Forge
 * Learning about AI hardware and systems
 * 3B courses at UW
 
