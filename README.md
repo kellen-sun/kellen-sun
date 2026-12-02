@@ -8,7 +8,7 @@ I like to read books, draw, play the guitar and workout in my free time.
 
 ## I'm currently working on:
 
-* Learning about AI hardware and systems
+* Learning about MLIR
 * 3B courses at UW
 
 ### 📫 Contact Me:
